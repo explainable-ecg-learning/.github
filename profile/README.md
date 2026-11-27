@@ -7,10 +7,11 @@ The work focuses on interpretable machine learning, clinically meaningful repres
 ### What we work on
 
 - Explainable models for ECG analysis
-- Concept bottleneck models (CBMs)
-- Unsupervised self-organizing maps (SOMs)
+- [Concept bottleneck models (CBMs)](https://github.com/explainable-ecg-learning/ecg-heartbeat-cbm)
+- [Unsupervised self-organizing maps (SOMs)](https://github.com/explainable-ecg-learning/ecg-som)
 - Post-hoc explainability methods for deep learning time-series models
 - Attribution methods and counterfactual explanations
 - Interpretation, visualization, and interactive applications
 - Synthetic generators for trustworthy ECG data
+- [Curated ECG datasets and data pipelines](https://github.com/explainable-ecg-learning/ecg-data-repo)
 - Reproducible research workflows for cardiac AI
